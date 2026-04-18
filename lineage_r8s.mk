@@ -26,6 +26,17 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Set maintainer
+MISTOS_MAINTAINER := "Alessandro"
+WITH_GMS := true
+TARGET_USES_MINI_GAPPS := true
+TARGET_ENABLE_BLUR := true
+TARGET_SUPPORTS_QUICK_TAP := true
+BYPASS_CHARGE_SUPPORTED := true
+TARGET_CUSTOM_UDFPS := true
+SURFACE_FLINGER_BOOST := true
+WITH_BCR := true
+
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := r8s
 PRODUCT_NAME := lineage_r8s
