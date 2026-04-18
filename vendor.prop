@@ -7,3 +7,12 @@ ro.vendor.fingerprint.request_touch_event=true
 ro.vendor.wifi.sap.interface=wlan1
 vendor.wifi.dualconcurrent.interface=wlan1
 wifi.concurrent.interface=wlan1
+
+ro.mist.display=1080 x 2400, 120 hz
+ro.mist.battery=45000mah
+ro.mist.soc=Exynos 990
+ro.mist.camera=12MP + 12MP + 8MP
+ro.mist.front=32MP
+ro.mist.platform=universal990
+ro.mist.screen=6.5' super amoled
+ro.mist.device.name=s20fe
