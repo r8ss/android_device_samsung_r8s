@@ -27,15 +27,18 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Set maintainer
-MISTOS_MAINTAINER := "Alessandro"
-WITH_GMS := true
-TARGET_USES_MINI_GAPPS := true
+AXION_CAMERA_REAR_INFO := 12,12,8
+AXION_CAMERA_FRONT_INFO := 32
+AXION_MAINTAINER := Alessandro
+AXION_PROCESSOR := Exynos990
+
 TARGET_ENABLE_BLUR := true
 TARGET_SUPPORTS_QUICK_TAP := true
 BYPASS_CHARGE_SUPPORTED := true
 TARGET_CUSTOM_UDFPS := true
 SURFACE_FLINGER_BOOST := true
 WITH_BCR := true
+TARGET_INCLUDE_AXFX := true
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := r8s
